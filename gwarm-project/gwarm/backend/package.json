@@ -1,0 +1,7 @@
+{
+  "name": "gwarm-backend",
+  "private": true,
+  "scripts": { "start": "node server.js", "register": "node server.js register" },
+  "dependencies": { "express": "^4.21.0" },
+  "engines": { "node": ">=18" }
+}
