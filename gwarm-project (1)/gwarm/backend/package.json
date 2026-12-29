@@ -1,0 +1,10 @@
+{
+  "name": "gwarm-backend",
+  "private": true,
+  "scripts": {
+    "start": "node --env-file=.env server.js",
+    "register": "node --env-file=.env server.js register"
+  },
+  "dependencies": { "express": "^4.21.0" },
+  "engines": { "node": ">=20.6" }
+}
